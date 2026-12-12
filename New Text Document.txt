@@ -1,0 +1,4 @@
+control + j is used for opening terminal in vs code.
+
+git config --global user.name "abdulqadir-shaikh" (first time to config the username and email in the system).
+git config --global user.email "faraz5705@outlook.com" (first time to config the username and email in the system).
